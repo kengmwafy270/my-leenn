@@ -1,0 +1,900 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="اكتشف إرث الحضارة الإسلامية العظيمة - العلم والفن والعمارة والثقافة">
+    <title>الحضارة الإسلامية - إرث العظمة والإبداع | لين الشرفاء</title>
+    <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@200;300;400;500;600;700;800;900&family=Noto+Naskh+Arabic:wght@400;500;700&display=swap" rel="stylesheet">
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" rel="stylesheet">
+    <link href="https://cdn.jsdelivr.net/npm/aos@2.3.4/dist/aos.css" rel="stylesheet">
+    <style>
+        :root {
+            --primary-gold: #D4AF37;
+            --primary-blue: #1E3A8A;
+            --secondary-blue: #2A5298;
+            --dark-blue: #0F172A;
+            --light-gold: #F4D03F;
+            --white: #FFFFFF;
+            --light-bg: #F8FAFC;
+            --shadow: 0 25px 50px -12px rgba(0,0,0,0.25);
+            --shadow-hover: 0 35px 70px -12px rgba(0,0,0,0.4);
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Cairo', 'Noto Naskh Arabic', sans-serif;
+            line-height: 1.9;
+            color: var(--dark-blue);
+            overflow-x: hidden;
+            background: linear-gradient(135deg, var(--primary-blue) 0%, var(--secondary-blue) 100%);
+        }
+
+        .container {
+            max-width: 1400px;
+            margin: 0 auto;
+            padding: 0 20px;
+        }
+
+        /* Header */
+        header {
+            background: rgba(15, 23, 42, 0.95);
+            backdrop-filter: blur(20px);
+            position: fixed;
+            width: 100%;
+            top: 0;
+            z-index: 10000;
+            transition: all 0.4s cubic-bezier(0.4, 0, 0.2, 1);
+            border-bottom: 1px solid rgba(244, 208, 63, 0.2);
+        }
+
+        nav {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 1.2rem 0;
+        }
+
+        .logo {
+            font-size: 2.2rem;
+            font-weight: 800;
+            background: linear-gradient(45deg, var(--primary-gold), var(--light-gold));
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-clip: text;
+            text-decoration: none;
+            display: flex;
+            align-items: center;
+            gap: 10px;
+        }
+
+        .nav-links {
+            display: flex;
+            list-style: none;
+            gap: 2.5rem;
+        }
+
+        .nav-links a {
+            color: var(--white);
+            text-decoration: none;
+            font-weight: 500;
+            font-size: 1.1rem;
+            position: relative;
+            transition: all 0.3s ease;
+        }
+
+        .nav-links a::after {
+            content: '';
+            position: absolute;
+            width: 0;
+            height: 2px;
+            bottom: -5px;
+            right: 0;
+            background: var(--primary-gold);
+            transition: width 0.3s ease;
+        }
+
+        .nav-links a:hover::after {
+            width: 100%;
+        }
+
+        .nav-links a:hover {
+            color: var(--primary-gold);
+            transform: translateY(-2px);
+        }
+
+        /* Hero Section */
+        .hero {
+            min-height: 100vh;
+            background: linear-gradient(rgba(0,0,0,0.6), rgba(0,0,0,0.4)), 
+                        url('https://images.unsplash.com/photo-1578662996442-48f60103fc96?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=2070&q=80');
+            background-size: cover;
+            background-position: center;
+            background-attachment: fixed;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            text-align: center;
+            color: var(--white);
+            position: relative;
+        }
+
+        .hero::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            bottom: 0;
+            background: radial-gradient(circle at 30% 20%, rgba(244,208,63,0.3) 0%, transparent 50%);
+        }
+
+        .hero-content {
+            position: relative;
+            z-index: 2;
+            max-width: 900px;
+        }
+
+        .hero-content h1 {
+            font-size: 4.5rem;
+            font-weight: 900;
+            margin-bottom: 1.5rem;
+            line-height: 1.2;
+            background: linear-gradient(45deg, var(--white), var(--primary-gold));
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-clip: text;
+        }
+
+        .hero-content .subtitle {
+            font-size: 1.6rem;
+            margin-bottom: 2.5rem;
+            opacity: 0.95;
+            font-weight: 300;
+        }
+
+        .cta-buttons {
+            display: flex;
+            gap: 1.5rem;
+            justify-content: center;
+            flex-wrap: wrap;
+        }
+
+        .cta-btn {
+            padding: 18px 45px;
+            font-size: 1.1rem;
+            font-weight: 600;
+            border-radius: 50px;
+            text-decoration: none;
+            transition: all 0.4s cubic-bezier(0.4, 0, 0.2, 1);
+            display: inline-flex;
+            align-items: center;
+            gap: 10px;
+            position: relative;
+            overflow: hidden;
+        }
+
+        .cta-primary {
+            background: linear-gradient(45deg, var(--primary-gold), var(--light-gold));
+            color: var(--dark-blue);
+            box-shadow: 0 10px 30px rgba(244,208,63,0.4);
+        }
+
+        .cta-secondary {
+            background: transparent;
+            color: var(--white);
+            border: 2px solid var(--primary-gold);
+        }
+
+        .cta-btn:hover {
+            transform: translateY(-8px);
+            box-shadow: var(--shadow-hover);
+        }
+
+        /* Section Styles */
+        section {
+            padding: 120px 0;
+        }
+
+        .section-title {
+            text-align: center;
+            font-size: 3.5rem;
+            font-weight: 800;
+            margin-bottom: 4rem;
+            color: var(--primary-blue);
+            position: relative;
+            line-height: 1.2;
+        }
+
+        .section-title::after {
+            content: '';
+            width: 120px;
+            height: 5px;
+            background: linear-gradient(90deg, var(--primary-gold), var(--light-gold));
+            position: absolute;
+            bottom: -15px;
+            left: 50%;
+            transform: translateX(-50%);
+            border-radius: 3px;
+        }
+
+        .section-subtitle {
+            text-align: center;
+            font-size: 1.4rem;
+            color: #64748B;
+            max-width: 800px;
+            margin: 0 auto 4rem;
+            font-weight: 300;
+        }
+
+        /* Stats Section */
+        .stats {
+            background: linear-gradient(135deg, var(--light-bg) 0%, #E2E8F0 100%);
+            padding: 80px 0;
+        }
+
+        .stats-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 3rem;
+            text-align: center;
+        }
+
+        .stat-item h3 {
+            font-size: 4rem;
+            font-weight: 900;
+            background: linear-gradient(45deg, var(--primary-gold), var(--light-gold));
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-clip: text;
+            margin-bottom: 1rem;
+        }
+
+        .stat-item p {
+            font-size: 1.3rem;
+            color: var(--primary-blue);
+            font-weight: 600;
+        }
+
+        /* Content Cards */
+        .content-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(420px, 1fr));
+            gap: 3.5rem;
+            margin-top: 4rem;
+        }
+
+        .content-card {
+            background: var(--white);
+            padding: 3.5rem 3rem;
+            border-radius: 25px;
+            box-shadow: var(--shadow);
+            transition: all 0.5s cubic-bezier(0.4, 0, 0.2, 1);
+            position: relative;
+            overflow: hidden;
+            border: 1px solid rgba(244,208,63,0.1);
+        }
+
+        .content-card::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 6px;
+            background: linear-gradient(90deg, var(--primary-gold), var(--light-gold));
+            border-radius: 25px 25px 0 0;
+        }
+
+        .content-card:hover {
+            transform: translateY(-15px) scale(1.02);
+            box-shadow: var(--shadow-hover);
+        }
+
+        .card-icon {
+            width: 80px;
+            height: 80px;
+            background: linear-gradient(135deg, var(--primary-gold), var(--light-gold));
+            border-radius: 20px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            margin-bottom: 2rem;
+            font-size: 2rem;
+            color: var(--dark-blue);
+            box-shadow: 0 10px 30px rgba(244,208,63,0.3);
+        }
+
+        .content-card h3 {
+            font-size: 2rem;
+            color: var(--primary-blue);
+            margin-bottom: 1.5rem;
+            font-weight: 700;
+        }
+
+        .content-card p {
+            font-size: 1.15rem;
+            color: #475569;
+            text-align: justify;
+            line-height: 1.9;
+        }
+
+        /* Gallery */
+        .gallery-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(380px, 1fr));
+            gap: 2.5rem;
+            margin-top: 4rem;
+        }
+
+        .gallery-item {
+            position: relative;
+            height: 350px;
+            border-radius: 25px;
+            overflow: hidden;
+            box-shadow: var(--shadow);
+            transition: all 0.6s cubic-bezier(0.4, 0, 0.2, 1);
+            cursor: pointer;
+        }
+
+        .gallery-item:hover {
+            transform: scale(1.05) translateY(-10px);
+            box-shadow: var(--shadow-hover);
+        }
+
+        .gallery-item img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            transition: transform 0.6s ease;
+        }
+
+        .gallery-item:hover img {
+            transform: scale(1.1);
+        }
+
+        .gallery-overlay {
+            position: absolute;
+            bottom: 0;
+            left: 0;
+            right: 0;
+            background: linear-gradient(transparent, rgba(0,0,0,0.9));
+            color: var(--white);
+            padding: 3rem 2rem 2rem;
+            transform: translateY(100%);
+            transition: transform 0.4s ease;
+        }
+
+        .gallery-item:hover .gallery-overlay {
+            transform: translateY(0);
+        }
+
+        /* Timeline */
+        .timeline {
+            position: relative;
+            max-width: 1200px;
+            margin: 0 auto;
+        }
+
+        .timeline::before {
+            content: '';
+            position: absolute;
+            width: 6px;
+            background: linear-gradient(to bottom, var(--primary-gold), var(--light-gold));
+            top: 0;
+            bottom: 0;
+            left: 50%;
+            transform: translateX(-50%);
+            border-radius: 3px;
+            box-shadow: 0 0 20px rgba(244,208,63,0.3);
+        }
+
+        .timeline-item {
+            padding: 3rem 0;
+            position: relative;
+            width: 50%;
+            opacity: 0;
+            transform: translateX(50px);
+            transition: all 0.8s ease;
+        }
+
+        .timeline-item.visible {
+            opacity: 1;
+            transform: translateX(0);
+        }
+
+        .timeline-item:nth-child(even) {
+            left: 50%;
+            transform: translateX(-50px);
+        }
+
+        .timeline-content {
+            background: var(--white);
+            padding: 3rem;
+            border-radius: 25px;
+            box-shadow: var(--shadow);
+            position: relative;
+            border: 1px solid rgba(244,208,63,0.2);
+        }
+
+        .timeline-content::before {
+            content: '';
+            position: absolute;
+            width: 25px;
+            height: 25px;
+            background: linear-gradient(135deg, var(--primary-gold), var(--light-gold));
+            border-radius: 50%;
+            top: 35px;
+            right: -12px;
+            box-shadow: 0 0 15px rgba(244,208,63,0.5);
+            z-index: 2;
+        }
+
+        .timeline-item:nth-child(even) .timeline-content::before {
+            left: -12px;
+            right: auto;
+        }
+
+        .timeline-date {
+            font-size: 1.3rem;
+            font-weight: 700;
+            color: var(--primary-gold);
+            margin-bottom: 1rem;
+        }
+
+        /* Footer */
+        footer {
+            background: var(--dark-blue);
+            color: var(--white);
+            padding: 4rem 0 2rem;
+            position: relative;
+            overflow: hidden;
+        }
+
+        .footer-content {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 3rem;
+            margin-bottom: 3rem;
+        }
+
+        .footer-section h3 {
+            color: var(--primary-gold);
+            margin-bottom: 1.5rem;
+            font-size: 1.5rem;
+        }
+
+        .creator-credit {
+            background: linear-gradient(135deg, var(--primary-gold), var(--light-gold));
+            color: var(--dark-blue);
+            padding: 2rem;
+            border-radius: 20px;
+            text-align: center;
+            font-weight: 700;
+            font-size: 1.3rem;
+            box-shadow: var(--shadow);
+            margin-top: 2rem;
+        }
+
+        /* Responsive */
+        @media (max-width: 768px) {
+            .hero-content h1 { font-size: 3rem; }
+            .section-title { font-size: 2.5rem; }
+            .timeline::before { left: 30px; }
+            .timeline-item { width: 100%; left: 0 !important; }
+            .timeline-item .timeline-content::before { left: 15px !important; right: auto !important; }
+            .cta-buttons { flex-direction: column; align-items: center; }
+        }
+
+        /* Custom Scrollbar */
+        ::-webkit-scrollbar {
+            width: 12px;
+        }
+
+        ::-webkit-scrollbar-track {
+            background: var(--light-bg);
+        }
+
+        ::-webkit-scrollbar-thumb {
+            background: linear-gradient(var(--primary-gold), var(--light-gold));
+            border-radius: 6px;
+        }
+    </style>
+</head>
+<body>
+    <!-- Header -->
+    <header>
+        <nav class="container">
+            <a href="#" class="logo">
+                <i class="fas fa-mosque"></i>
+                الحضارة الإسلامية
+            </a>
+            <ul class="nav-links">
+                <li><a href="#home">الرئيسية</a></li>
+                <li><a href="#history">التاريخ العميق</a></li>
+                <li><a href="#science">الإنجازات العلمية</a></li>
+                <li><a href="#art">الفن والعمارة</a></li>
+                <li><a href="#timeline">الجدول الزمني</a></li>
+                <li><a href="#legacy">الإرث العالمي</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+        <div class="hero-content container" data-aos="fade-up">
+            <h1>الحضارة الإسلامية</h1>
+            <p class="subtitle">أعظم حضارة في التاريخ البشري امتدت لألف عام، أضاءت العالم بالعلم والفلسفة والفن والعمارة، وأرست أسس الحضارة الحديثة</p>
+            <div class="cta-buttons">
+                <a href="#history" class="cta-btn cta-primary">
+                    <i class="fas fa-book"></i>
+                    اكتشف التاريخ
+                </a>
+                <a href="#timeline" class="cta-btn cta-secondary">
+                    <i class="fas fa-clock"></i>
+                    الجدول الزمني
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Stats Section -->
+    <section class="stats">
+        <div class="container">
+            <div class="stats-grid">
+                <div class="stat-item" data-aos="fade-up" data-aos-delay="100">
+                    <h3>1000+</h3>
+                    <p>سنة من الإزدهار</p>
+                </div>
+                <div class="stat-item" data-aos="fade-up" data-aos-delay="200">
+                    <h3>500+</h3>
+                    <p>عالم وعالمة</p>
+                </div>
+                <div class="stat-item" data-aos="fade-up" data-aos-delay="300">
+                    <h3>10 ملايين</h3>
+                    <p>كتاب مكتوب</p>
+                </div>
+                <div class="stat-item" data-aos="fade-up" data-aos-delay="400">
+                    <h3>أوروبا كلها</h3>
+                    <p>تأثرت بالحضارة</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- History Section -->
+    <section id="history">
+        <div class="container">
+            <h2 class="section-title" data-aos="fade-up">التاريخ العميق للحضارة الإسلامية</h2>
+            <p class="section-subtitle" data-aos="fade-up" data-aos-delay="200">من بعثة النبي إلى سقوط بغداد، مروراً بأعظم عصور النهضة البشرية</p>
+            
+            <div class="content-grid">
+                <div class="content-card" data-aos="fade-right">
+                    <div class="card-icon">
+                        <i class="fas fa-mosque"></i>
+                    </div>
+                    <h3>البعثة النبوية والخلفاء الراشدين (610-661 م)</h3>
+                    <p>بدأت الحضارة ببعثة النبي محمد صلى الله عليه وسلم في مكة، ثم هجرة إلى المدينة المنورة حيث أُسست أول دولة إسلامية. الخلفاء الراشدون (أبو بكر، عمر، عثمان، علي) وسّعوا الدولة من المحيط الهادئ إلى المحيط الأطلسي في 30 سنة فقط، مُطبقين نظاماً اقتصادياً وسياسياً عادلاً لم يُعرف مثله.</p>
+                </div>
+
+                <div class="content-card" data-aos="fade-left">
+                    <div class="card-icon">
+                        <i class="fas fa-crown"></i>
+                    </div>
+                    <h3>الدولة الأموية (661-750 م)</h3>
+                    <p>عاصمتها دمشق، بلغت أوج التوسع الجغرافي. بنوا أول جامع كبير (الجامع الأموي)، وأسسوا نظاماً إدارياً متقدماً. ترجمت الأدب الفارسي والهندي، وبدأت ملامح النهضة العلمية تظهر مع علماء مثل الزهراوي وابن مسكويه.</p>
+                </div>
+
+                <div class="content-card" data-aos="fade-right">
+                    <div class="card-icon">
+                        <i class="fas fa-book-open"></i>
+                    </div>
+                    <h3>الدولة العباسية - الذروة الذهبية (750-1258 م)</h3>
+                    <p>بغداد عاصمة العالم، تأسس بيت الحكمة (832 م) بأمر المأمون. ترجمت 100 ألف مخطوطة يونانية، هندية، فارسية. ازدهرت الفلسفة مع الكندي والفارابي وابن سينا، والرياضيات مع الخوارزمي.</p>
+                </div>
+
+                <div class="content-card" data-aos="fade-left">
+                    <div class="card-icon">
+                        <i class="fas fa-globe"></i>
+                    </div>
+                    <h3>الأندلس والمغرب والمشرق</h3>
+                    <p>ازدهرت حضارات موازية: الأندلس (قرطبة، غرناطة)، المغرب (فاس، مراكش)، والمشرق (القاهرة). كانت قرطبة تضم 70 مكتبة عامة ونصف مليون كتاب بينما لم تكن روما تملك سوى مكتبة واحدة!</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Gallery Section -->
+    <section id="art" style="background: var(--light-bg);">
+        <div class="container">
+            <h2 class="section-title" data-aos="fade-up">جواهر الفن والعمارة الإسلامية</h2>
+            <p class="section-subtitle" data-aos="fade-up" data-aos-delay="200">من المساجد الضخمة إلى الزخارف الدقيقة، فن فريد عكس التوحيد والكمال</p>
+            
+            <div class="gallery-grid">
+                <div class="gallery-item" data-aos="zoom-in" data-aos-delay="100">
+                    <img src="https://images.unsplash.com/photo-1580130777812-818a2261bb4c?ixlib=rb-4.0.3&auto=format&fit=crop&w=2070&q=80" alt="الجامع الأموي">
+                    <div class="gallery-overlay">
+                        <h3>الجامع الأموي بدمشق</h3>
+                        <p>أعظم تحف العمارة الإسلامية - 715 م</p>
+                    </div>
+                </div>
+                <div class="gallery-item" data-aos="zoom-in" data-aos-delay="200">
+                    <img src="https://images.unsplash.com/photo-1542601906990-b4d3fb778b09?ixlib=rb-4.0.3&auto=format&fit=crop&w=2071&q=80" alt="قصر الحمراء">
+                    <div class="gallery-overlay">
+                        <h3>قصر الحمراء بغرناطة</h3>
+                        <p>جوهرة الأندلس - القرن 14</p>
+                    </div>
+                </div>
+                <div class="gallery-item" data-aos="zoom-in" data-aos-delay="300">
+                    <img src="https://images.unsplash.com/photo-1578662996442-48f60103fc96?ixlib=rb-4.0.3&auto=format&fit=crop&w=2070&q=80" alt="المسجد الأزرق">
+                    <div class="gallery-overlay">
+                        <h3>المسجد الأزرق بإسطنبول</h3>
+                        <p>فن الفسيفساء العثماني</p>
+                    </div>
+                </div>
+                <div class="gallery-item" data-aos="zoom-in" data-aos-delay="400">
+                    <img src="https://images.unsplash.com/photo-1518709268805-4e9042af2176?ixlib=rb-4.0.3&auto=format&fit=crop&w=2070&q=80" alt="تاج محل">
+                    <div class="gallery-overlay">
+                        <h3>تاج محل</h3>
+                        <p>ذروة العمارة المغولية - 1632 م</p>
+                    </div>
+                </div>
+                <div class="gallery-item" data-aos="zoom-in" data-aos-delay="500">
+                    <img src="https://images.unsplash.com/photo-1558618047-3c8c76fdd7e4?ixlib=rb-4.0.3&auto=format&fit=crop&w=2070&q=80" alt="مسجد الحسن الثاني">
+                    <div class="gallery-overlay">
+                        <h3>مسجد الحسن الثاني</h3>
+                        <p>العمارة المغربية الحديثة</p>
+                    </div>
+                </div>
+                <div class="gallery-item" data-aos="zoom-in" data-aos-delay="600">
+                    <img src="https://images.unsplash.com/photo-1564507592333-c606b82e86bd?ixlib=rb-4.0.3&auto=format&fit=crop&w=2070&q=80" alt="الخط العربي">
+                    <div class="gallery-overlay">
+                        <h3>الخط العربي والزخارف</h3>
+                        <p>فن الخط - أرفع تعبير عن الجمال</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Science Section -->
+    <section id="science">
+        <div class="container">
+            <h2 class="section-title" data-aos="fade-up">الإنجازات العلمية الخالدة</h2>
+            <p class="section-subtitle" data-aos="fade-up" data-aos-delay="200">أرسى المسلمون أسس العلوم الحديثة قبل أوروبا بقرون</p>
+            
+            <div class="content-grid">
+                <div class="content-card" data-aos="fade-right">
+                    <div class="card-icon">
+                        <i class="fas fa-flask"></i>
+                    </div>
+                    <h3>الطب والصيدلة</h3>
+                    <p><strong>ابن سينا</strong> (980-1037): "القانون في الطب" استخدم لـ600 سنة في أوروبا. <strong>الزهراوي</strong> (936-1013): أبو الجراحة الحديثة، وصف 200 أداة جراحية. <strong>الرازي</strong>: ميز بين الجدري والحصبة، أول استخدام التجارب السريرية.</p>
+                </div>
+
+                <div class="content-card" data-aos="fade-left">
+                    <div class="card-icon">
+                        <i class="fas fa-calculator"></i>
+                    </div>
+                    <h3>الرياضيات والهندسة</h3>
+                    <p><strong>الخوارزمي</strong> (780-850): أبو الجبر والخوارزميات، أدخل الأرقام العربية. <strong>عمر الخيام</strong>: حل المعادلات التربيعية. <strong>الكاشي</strong>: حسب π بدقة 16 رقم عشري قبل 200 سنة من نيوتن.</p>
+                </div>
+
+                <div class="content-card" data-aos="fade-right">
+                    <div class="card-icon">
+                        <i class="fas fa-eye"></i>
+                    </div>
+                    <h3>البصريات والفيزياء</h3>
+                    <p><strong>ابن الهيثم</strong> (965-1040): أبو البصريات الحديثة، كتب "المناظر"، أثبت أن الرؤية من العين للجسم لا العكس. اخترع الكاميرا المظلمة وأول عدسة مكبرة.</p>
+                </div>
+
+                <div class="content-card" data-aos="fade-left">
+                    <div class="card-icon">
+                        <i class="fas fa-star"></i>
+                    </div>
+                    <h3>الفلك والهندسة المدنية</h3>
+                    <p><strong>البيروني</strong>: قاس محيط الأرض بدقة مذهلة. <strong>الجزري</strong>: أبو الروبوتات، اخترع 100 آلة ميكانيكية. بنوا قنوات ري تغذي ملايين الأفدنة.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Timeline -->
+    <section id="timeline">
+        <div class="container">
+            <h2 class="section-title" data-aos="fade-up">الجدول الزمني الكامل</h2>
+            <p class="section-subtitle" data-aos="fade-up" data-aos-delay="200">من البداية إلى الذروة والإرث الخالد</p>
+            
+            <div class="timeline">
+                <div class="timeline-item">
+                    <div class="timeline-content">
+                        <div class="timeline-date">610 م</div>
+                        <h3>البعثة النبوية</h3>
+                        <p>نزول الوحي على النبي محمد صلى الله عليه وسلم في غار حراء</p>
+                    </div>
+                </div>
+                <div class="timeline-item">
+                    <div class="timeline-content">
+                        <div class="timeline-date">622 م</div>
+                        <h3>الهجرة المدينة</h3>
+                        <p>تأسيس أول دولة إسلامية وأول دستور في التاريخ</p>
+                    </div>
+                </div>
+                <div class="timeline-item">
+                    <div class="timeline-content">
+                        <div class="timeline-date">661 م</div>
+                        <h3>الدولة الأموية</h3>
+                        <p>دمشق عاصمة العالم الإسلامي، أكبر إمبراطورية في التاريخ</p>
+                    </div>
+                </div>
+                <div class="timeline-item">
+                    <div class="timeline-content">
+                        <div class="timeline-date">750 م</div>
+                        <h3>الثورة العباسية</h3>
+                        <p>بغداد جديدة عاصمة العلم والحضارة</p>
+                    </div>
+                </div>
+                <div class="timeline-item">
+                    <div class="timeline-content">
+                        <div class="timeline-date">832 م</div>
+                        <h3>بيت الحكمة</h3>
+                        <p>أول جامعة في التاريخ، ترجمة كل المعرفة البشرية</p>
+                    </div>
+                </div>
+                <div class="timeline-item">
+                    <div class="timeline-content">
+                        <div class="timeline-date">1000 م</div>
+                        <h3>ذروة الإزدهار</h3>
+                        <p>قرطبة وبغداد والقاهرة مراكز العالم</p>
+                    </div>
+                </div>
+                <div class="timeline-item">
+                    <div class="timeline-content">
+                        <div class="timeline-date">1258 م</div>
+                        <h3>سقوط بغداد</h3>
+                        <p>نهاية العصر الذهبي لكن الإرث خالد</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Legacy Section -->
+    <section id="legacy" style="background: var(--light-bg);">
+        <div class="container">
+            <h2 class="section-title" data-aos="fade-up">الإرث العالمي الخالد</h2>
+            <p class="section-subtitle" data-aos="fade-up" data-aos-delay="200">كيف شكّلت الحضارة الإسلامية العالم الحديث</p>
+            
+            <div class="content-grid">
+                <div class="content-card" data-aos="fade-right">
+                    <div class="card-icon">
+                        <i class="fas fa-university"></i>
+                    </div>
+                    <h3>النهضة الأوروبية</h3>
+                    <p>صلاح الدين ترجم كتب ابن سينا والخوارزمي إلى اللاتينية. طلاب أوروبيون زاروا الأندلس ليتعلموا. الجامعات الأوروبية (أكسفورد، باريس) تأثرت بالجامعات الإسلامية.</p>
+                </div>
+                <div class="content-card" data-aos="fade-left">
+                    <div class="card-icon">
+                        <i class="fas fa-laptop"></i>
+                    </div>
+                    <h3>التكنولوجيا الحديثة</h3>
+                    <p>الخوارزميات في الحواسيب، الجراحة الحديثة، البصريات، علم الفلك، كلها من إرث المسلمين. الأرقام التي نستخدمها يومياً هي "الأرقام العربية".</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3>الحضارة الإسلامية</h3>
+                    <p>مشروع رقمي يوثق أعظم حضارة في التاريخ البشري، ليعيد إحياء الإرث العظيم للأجيال القادمة.</p>
+                </div>
+                <div class="footer-section">
+                    <h3>الروابط المهمة</h3>
+                    <ul>
+                        <li><a href="#history">التاريخ</a></li>
+                        <li><a href="#science">العلم</a></li>
+                        <li><a href="#art">الفن</a></li>
+                        <li><a href="#timeline">الجدول الزمني</a></li>
+                    </ul>
+                </div>
+            </div>
+            
+            <div class="creator-credit" data-aos="fade-up">
+                <i class="fas fa-heart" style="color: #ef4444; margin-left: 10px;"></i>
+                صُمم وطُور بعناية فائقة بواسطة <strong>لين الشرفاء</strong>
+                <br>
+                <small>مع 💖 للحضارة الإسلامية العظيمة</small>
+            </div>
+            
+            <div style="text-align: center; margin-top: 2rem; color: #94A3B8;">
+                &copy; 2024 جميع الحقوق محفوظة | لين الشرفاء
+            </div>
+        </div>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/aos@2.3.4/dist/aos.js"></script>
+    <script>
+        // Initialize AOS
+        AOS.init({
+            duration: 1000,
+            once: true,
+            offset: 100
+        });
+
+        // Header scroll effect
+        window.addEventListener('scroll', () => {
+            const header = document.querySelector('header');
+            header.style.background = window.scrollY > 100 
+                ? 'rgba(15, 23, 42, 0.98)' 
+                : 'rgba(15, 23, 42, 0.95)';
+        });
+
+        // Smooth scrolling
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function (e) {
+                e.preventDefault();
+                const target = document.querySelector(this.getAttribute('href'));
+                target.scrollIntoView({
+                    behavior: 'smooth',
+                    block: 'start'
+                });
+            });
+        });
+
+        // Timeline animation
+        const timelineObserver = new IntersectionObserver((entries) => {
+            entries.forEach((entry, index) => {
+                if (entry.isIntersecting) {
+                    setTimeout(() => {
+                        entry.target.classList.add('visible');
+                    }, index * 200);
+                }
+            });
+        });
+
+        document.querySelectorAll('.timeline-item').forEach(item => {
+            timelineObserver.observe(item);
+        });
+
+        // Counter animation for stats
+        function animateCounters() {
+            const counters = document.querySelectorAll('.stat-item h3');
+            counters.forEach(counter => {
+                const target = parseInt(counter.textContent.replace(/[^\d]/g, ''));
+                const increment = target / 100;
+                let current = 0;
+                const updateCounter = () => {
+                    if (current < target) {
+                        current += increment;
+                        counter.textContent = Math.ceil(current) + (target > 1000 ? 'K+' : '+');
+                        requestAnimationFrame(updateCounter);
+                    } else {
+                        counter.textContent = target + (target > 1000 ? 'K+' : '+');
+                    }
+                };
+                updateCounter();
+            });
+        }
+
+        const statsObserver = new IntersectionObserver((entries) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    animateCounters();
+                    statsObserver.unobserve(entry.target);
+                }
+            });
+        });
+
+        document.querySelector('.stats').addEventListener('mouseenter', animateCounters);
+    </script>
+</body>
+</html>
